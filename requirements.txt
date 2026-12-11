@@ -13,4 +13,4 @@ scikit-learn==1.9.0
 faiss-cpu==1.15.0
 sentence-transformers==5.7.0
 langchain-google-genai==0.0.9
-pillow==12.3.0
+pillow==13.0.0
